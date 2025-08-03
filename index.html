@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Book Cataloging Tool</title>
+  <meta charset="UTF-8" />
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px auto; width: 90%; max-width: 800px; }
+    textarea, pre { width: 100%; padding: 10px; font-size: 15px; }
+    textarea { height: 120px; border-radius: 6px; }
+    button { width: 100%; padding: 12px; margin-top: 10px; background-color: #007a00; color: white; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; }
+    #log { background: #f9f9f9; height: 250px; overflow-y: auto; white-space: pre-wrap; margin-top: 20px; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <h2>📚 Book Catalog Agent (HTML Version)</h2>
+  <textarea id="searchInput" placeholder="e.g. New books on artificial intelligence, July 2025"></textarea>
+  <button id="runBtn">Search & Catalog</button>
+  <pre id="log">Ready.</pre>
+
+  <script src="main.js"></script>
+</body>
+</html>
